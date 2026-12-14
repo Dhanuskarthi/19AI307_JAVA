@@ -24,8 +24,8 @@ b)	If the condition is false, print "false" using the 'print' method of 'System.
  ```
 /*
 Program to implement a variable and operators using Java
-Developed by: V Rishon Anand
-RegisterNumber: 212224240135  
+Developed by: Dhanuskarthi S
+RegisterNumber: 212224230058
 */
 ```
 
