@@ -26,8 +26,8 @@ b)	Call the `display(8, 9)` method on the `ad` object
  ```
 /*
 Program to implement a access modifiers using Java
-Developed by: V Rishon Anand
-RegisterNumber:  212224240135
+Developed by: Dhanuskarthi S
+RegisterNumber:  212224230058
 */
 ```
 
