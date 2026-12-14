@@ -21,8 +21,8 @@ b.	If false, print 'num' followed by " is Non-Zero"
  ```
 /*
 Program to implement a class & objects using Java
-Developed by: V Rishon Anand
-RegisterNumber:  212224240135
+Developed by: Dhanuskarthi S
+RegisterNumber:  212224230058
 */
 ```
 
